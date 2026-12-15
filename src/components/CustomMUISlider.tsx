@@ -1,11 +1,11 @@
 
 import React, { Component } from 'react';
 import { Slider } from '@mui/material';
-import { BryntumGantt } from '@bryntum/gantt-react-thin';
-import { EditorConfig } from '@bryntum/core-thin';
+import { BryntumGantt } from '@bryntum/gantt-react-enterprise';
+import { type Gantt } from '@bryntum/gantt-enterprise';
 
-export default class CustomMUISlider extends Component<{ ref: BryntumGantt, instance: EditorConfig }> {
-    state = { value : this.props.instance.features.cellEdit.editor?.initialValues?.percentDone || 0 };
+export default class CustomMUISlider extends Component<{ ref: BryntumGantt, instance: Gantt }> {
+    state = { value : (this.props.instance.features.cellEdit as any).editor?.initialValues?.percentDone || 0 };
 
     // eslint-disable-next-line
     getValue(value: number) {
@@ -25,7 +25,7 @@ export default class CustomMUISlider extends Component<{ ref: BryntumGantt, inst
     }
 
     onChangeHandler(_ : Event, value: number | number[]) {
-        const editor = this.props.instance.features.cellEdit.editor;
+        const editor = (this.props.instance.features.cellEdit as any).editor;
         const { record, dataField } = editor;
         record[dataField] = value;
     }

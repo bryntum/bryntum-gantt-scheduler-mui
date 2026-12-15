@@ -1,10 +1,10 @@
-import { BryntumGanttProjectModelProps, BryntumGanttProps } from '@bryntum/gantt-react-thin';
+import { BryntumGanttProjectModelProps, BryntumGanttProps } from '@bryntum/gantt-react-enterprise';
 
 const ganttProps : BryntumGanttProps = {
     startDate               : '2025-01-14',
     weekStartDay            : 1,
     viewPreset              : 'weekAndDayLetter',
-    resourceImageFolderPath : './images/team/'
+    resourceImagePath       : './images/team/'
 };
 
 const ganttProjectProps : BryntumGanttProjectModelProps = {

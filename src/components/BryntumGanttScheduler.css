@@ -1,5 +1,10 @@
-@import '@bryntum/core-thin/core.material.css';
-@import '@bryntum/grid-thin/grid.material.css';
-@import '@bryntum/scheduler-thin/scheduler.material.css';
-@import '@bryntum/schedulerpro-thin/schedulerpro.material.css';
-@import '@bryntum/gantt-thin/gantt.material.css';
+@import '@bryntum/core-enterprise/fontawesome/css/fontawesome.css';
+@import '@bryntum/core-enterprise/fontawesome/css/solid.css';
+@import '@bryntum/core-enterprise/core.thin.css';
+@import '@bryntum/grid-enterprise/grid.thin.css';
+@import '@bryntum/scheduler-enterprise/scheduler.thin.css';
+@import '@bryntum/gantt-enterprise/gantt.thin.css';
+@import '@bryntum/core-enterprise/material3-light.css';
+@import '@bryntum/grid-enterprise/material3-light.css';
+@import '@bryntum/scheduler-enterprise/material3-light.css';
+@import '@bryntum/gantt-enterprise/material3-light.css';

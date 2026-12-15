@@ -1,13 +1,13 @@
 import { useRef, useState, useEffect, LegacyRef } from 'react';
-import { BryntumGantt, BryntumGanttProjectModel } from '@bryntum/gantt-react-thin';
-import { BryntumScheduler } from '@bryntum/scheduler-react-thin';
+import { BryntumGantt, BryntumGanttProjectModel } from '@bryntum/gantt-react-enterprise';
+import { BryntumScheduler } from '@bryntum/scheduler-react-enterprise';
 import { ganttProps, ganttProjectProps } from '../ganttConfig';
 import { Box, Button, Tooltip } from '@mui/material';
 import { schedulerProps } from '../schedulerConfig';
-import { BryntumSplitter } from '@bryntum/core-react-thin';
+import { BryntumSplitter } from '@bryntum/core-react-enterprise';
 import { ZoomIn, ZoomOut } from '@mui/icons-material';
 import CustomMUISlider from './CustomMUISlider';
-import { EditorConfig } from '@bryntum/core-thin';
+import { type Gantt } from '@bryntum/gantt-enterprise';
 import './BryntumGanttScheduler.css';
 
 
@@ -26,7 +26,7 @@ export default function BryntumGanttScheduler() {
             field     : 'percentDone',
             showValue : false,
             width     : 160,
-            editor    : (ref: (LegacyRef<CustomMUISlider> | undefined) & BryntumGantt, instance: EditorConfig) => <CustomMUISlider instance={instance} ref={ref} />
+            editor    : (ref: (LegacyRef<CustomMUISlider> | undefined) & BryntumGantt, instance: Gantt) => <CustomMUISlider instance={instance} ref={ref} />
         },
         { type : 'resourceassignment', text : 'Assigned Resources', showAvatars : true, width : 160 }
     ]);

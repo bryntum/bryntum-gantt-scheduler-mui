@@ -1,5 +1,5 @@
-import { BryntumSchedulerProps } from '@bryntum/scheduler-react-thin';
-import { EventModel } from '@bryntum/scheduler-thin';
+import { BryntumSchedulerProps } from '@bryntum/scheduler-react-enterprise';
+import { EventModel } from '@bryntum/scheduler-enterprise';
 
 type Record =  {
     events: EventModel[];
